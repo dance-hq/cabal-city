@@ -8,10 +8,10 @@
     "render": "node scripts/render.mjs"
   },
   "dependencies": {
-    "@remotion/cli": "^4.0.537",
+    "@remotion/cli": "^4.0.549",
     "@remotion/fonts": "^4.0.537",
     "@remotion/media-utils": "^4.0.537",
-    "@remotion/renderer": "^4.0.537",
+    "@remotion/renderer": "^4.0.549",
     "geist": "^1.8.2",
     "lucide-react": "^1.61.0",
     "react": "^19.3.1",
